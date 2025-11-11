@@ -17,6 +17,7 @@ El script utiliza el método estándar de TensorFlow, `tf.config.list_physical_d
 ### Código Clave
 ```python
 gpus = tf.config.list_physical_devices('GPU')
+```
 
 ## verify_rocm_pytorch.py
 
@@ -31,5 +32,6 @@ torch.cuda.is_available(): Confirma si hay un dispositivo compatible (CUDA o HIP
 torch.version.hip: Comprueba si el binario de PyTorch fue compilado específicamente con soporte para HIP/ROCm, validando la configuración en sistemas AMD.
 
 ### Código Clave
-
+```python
 rocm_available = torch.cuda.is_available() and (torch.version.hip is not None)
+```
